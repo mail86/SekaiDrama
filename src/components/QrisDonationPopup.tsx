@@ -58,20 +58,8 @@ export default function QrisDonationPopup() {
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
   useEffect(() => {
-    setIsVisible(true);
-
-    const timer = setInterval(() => {
-      setCountdown((prev) => {
-        if (prev <= 1) {
-          clearInterval(timer);
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
-
-    return () => clearInterval(timer);
-  }, []);
+  setIsVisible(false);
+}, []);
 
   useEffect(() => {
     if (!hasUserSelectedTab) {
